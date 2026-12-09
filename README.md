@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile](profile(1).svg)
+![Profile](profile (1).svg)
 
 </div>
 
