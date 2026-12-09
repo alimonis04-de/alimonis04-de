@@ -7,7 +7,7 @@
 <h1 align="center">Hi, I'm Qazi Ali Monis 👋</h1>
 
 <p align="center">
-  <b>Your Title</b> · Karachi, Pakistan<br>
+   · Karachi, Pakistan<br>
   I build clean, reliable software and enjoy learning something new every week.
 </p>
 
