@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile](profile.svg)
+![Profile](profile(1).svg)
 
 </div>
 
@@ -27,6 +27,7 @@
 - 🤝 Open to collaborating on: **786ServiceX**
 - 💬 Ask me about: **Programming and Arts**
 - ⚡ Fun fact: **I Don't Chase Money, I Build Value And Money Follows**
+- 📫 Reach me at: didda045@gmail.com
 
 ## 🛠️ Tech Stack
 
