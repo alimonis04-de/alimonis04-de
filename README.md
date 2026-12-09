@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/alimonis04-de/alimonis04-de/1bbb7fe301271db87242dd8be63590d88f93dbfa/profile%20(1).svg" width="500px">
+<img src="https://raw.githubusercontent.com/alimonis04-de/alimonis04-de/1bbb7fe301271db87242dd8be63590d88f93dbfa/profile%20(1).svg" width="100%">
 
 
 </div>
