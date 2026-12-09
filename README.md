@@ -15,7 +15,7 @@
   <!-- <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> -->
   <a href="mailto:didda045@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <!-- <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white"></a> -->
-  <a href="https://github.com/alimonis04-de"><img src="https://i.namu.wiki/i/nJLEdQCIL5c8XMh7dYQW-bcX8BkLqKZGw0R2fOMDX2IKQadQAWZipD2OeV7158IXJo1eVcy4XiCOTiKvjtsESg.webp">
+  <a href="https://github.com/alimonis04-de"><img src="https://img.shields.io/badge/GitHub-Profile-EA4335?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
@@ -44,10 +44,10 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=github_dark&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+</p> -->
 
 ## 📌 Featured Projects
 
@@ -60,4 +60,6 @@
 
 Best way to reach me is by **email** . I reply within a day or two.
 
-<p align="center"><sub>Profile art generated from a photo of me with a small Python script.</sub></p>
+
+
+<p align="center"><sub>QAZi ALi MONiS</sub>
