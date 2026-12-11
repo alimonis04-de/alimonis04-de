@@ -56,6 +56,7 @@
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**SLT - Habib Public School Website**](https://alimonis04-de.github.io/SLT---LeaderinME-Website/) | The Student Lighthouse Team (SLT) is more than a student leadership initiative — it is a movement of young changemakers. This website represents our vision of empowering students, inspiring innovation, promoting the 7 Habits, and transforming ideas into meaningful action. Built on the values of leadership, responsibility, collaboration, and service, it showcases our journey towards creating a stronger school community and a brighter future. | HTML5, CSS3, Bootstrap LIbrary |
+| [**786ServiceX - Startup**](https://alimonis04-de.github.io/Official-786ServiceX/index.html) | 786ServiceX is a digital healthcare service platform that helps people discover registered healthcare professionals, explore available services, request appointments and manage their bookings through one website. | HTML5, CSS3, Bootstrap LIbrary |
 
 
 ## 📫 Get in Touch
