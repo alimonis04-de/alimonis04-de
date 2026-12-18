@@ -30,16 +30,10 @@
 - ⚡ Fun fact: **I Don't Chase Money, I Build Value And Money Follows**
 - 📫 Reach me at: didda045@gmail.com
 
-
-
-
-
-
-
-
-
-
-
+<br>
+<br>
+<br>
+<br>
 ### 💻 Tech Stack & Tools
 
 **Frontend Development**
