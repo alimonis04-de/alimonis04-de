@@ -59,13 +59,16 @@
   <!-- <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> -->
   <!-- <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"> -->
 <!-- </p> -->
-
-## 📊 GitHub Stats
+<br>
+<br>
+<br>
+<br>
 
 <!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=github_dark&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=github_dark&hide_border=true" />
 </p> -->
+
 
 ## 📌 Featured Projects
 
@@ -74,6 +77,10 @@
 | [**SLT - Habib Public School Website**](https://alimonis04-de.github.io/SLT---LeaderinME-Website/) | The Student Lighthouse Team (SLT) is more than a student leadership initiative — it is a movement of young changemakers. This website represents our vision of empowering students, inspiring innovation, promoting the 7 Habits, and transforming ideas into meaningful action. Built on the values of leadership, responsibility, collaboration, and service, it showcases our journey towards creating a stronger school community and a brighter future. | HTML5, CSS3, JavaScript, Bootstrap LIbrary, Customized AI Chatbot |
 | [**786ServiceX - Startup**](https://alimonis04-de.github.io/Official-786ServiceX/index.html) | 786ServiceX is a digital healthcare service platform that helps people discover registered healthcare professionals, explore available services, request appointments and manage their bookings through one website. | HTML5, CSS3, Bootstrap LIbrary |
 
+<br>
+<br>
+<br>
+<br>
 
 ## 📫 Get in Touch
 
