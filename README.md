@@ -1,5 +1,39 @@
 <div align="center">
 
+<img src="./card.svg" alt="alimonis04-de GitHub profile card" width="100%" />
+
+<br/>
+
+<a href="mailto:didda045@gmail.com"><img src="https://img.shields.io/badge/Email-didda045%40gmail.com-ffa657?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/alimonis04-de"><img src="https://img.shields.io/badge/GitHub-alimonis04--de-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
 <img src="https://raw.githubusercontent.com/alimonis04-de/alimonis04-de/1bbb7fe301271db87242dd8be63590d88f93dbfa/profile%20(1).svg" width="100%">
 
 
